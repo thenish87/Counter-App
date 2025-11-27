@@ -1,0 +1,77 @@
+/* Center everything */
+/* Make sure html & body take full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full-page background */
+.container {
+  background-image: url("https://as2.ftcdn.net/v2/jpg/02/38/24/07/1000_F_238240773_Y8B8vQJyrKZnHBdQEhD0MnrjZu0C4GbS.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;         /* Full viewport height */
+  text-align: center;
+  font-family: Arial, sans-serif;
+  flex-direction: column;
+}
+
+
+h1 {
+  color: thistle;
+  font-size: 50px;
+}
+
+/* Since there is only 1 card, center it */
+.counters {
+  display: flex;
+  justify-content: center;
+}
+
+/* Counter card */
+.card {
+  width: 300px;
+  padding: 50px;
+  background: #d2cfcf;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* Number */
+.count {
+  color: rgb(3, 46, 46);
+  font-size: 80px;
+  margin: 10px 0;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+button {
+  padding: 10px 30px;
+  background: #bda728;
+  color: rgb(249, 247, 247);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #b0b181;
+}
